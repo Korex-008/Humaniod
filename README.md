@@ -2,6 +2,11 @@
 
 This project implements a smart humanoid robot equipped with a visual system and speech capabilities. The robot is designed to interact with its environment, process visual information, and communicate using natural language.
 
+## Key Systems
+Visual System: Integrated with Smart Glass technology for remote human-machine interaction.
+Processing: Real-time environment mapping and object recognition.
+Speech: Natural language communication for interactive feedback.
+
 ## Project Structure
 
 ```
